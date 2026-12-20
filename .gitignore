@@ -1,0 +1,17 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+
+# Dataset
+dataset/
+
+# Test images and videos
+test_image.jpg
+test_video.mp4
+test_video2.mp4
